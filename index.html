@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUGUCO | Catálogo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(90deg, #000, #0a1aff);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ff0000;
+    margin: 0;
+    font-size: 32px;
+}
+
+section {
+    padding: 30px;
+}
+
+h2 {
+    color: #0a1aff;
+    border-left: 5px solid #ff0000;
+    padding-left: 10px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 10px #0a1aff55;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: #ff0000;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #ff0000, #0a1aff);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.payments img {
+    width: 80px;
+    margin: 10px;
+}
+
+footer {
+    background: #111;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>GUGUCO</h1>
+    <p>Catálogo oficial</p>
+</header>
+
+<section>
+    <h2>Productos</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="Producto">
+            <h3>Peluche Premium</h3>
+            <p class="price">$15.00</p>
+            <button onclick="comprar('Peluche Premium - $15')">Comprar</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="Producto">
+            <h3>Audífonos Bluetooth</h3>
+            <p class="price">$25.00</p>
+            <button onclick="comprar('Audífonos Bluetooth - $25')">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Visión</h2>
+    <p>Ser una marca moderna, confiable y accesible que conecte productos innovadores con personas reales.</p>
+
+    <h2>Misión</h2>
+    <p>Ofrecer productos de calidad con atención directa, rápida y personalizada a través de plataformas digitales.</p>
+</section>
+
+<section>
+    <h2>Comprobantes de pago</h2>
+    <p>Aceptamos transferencias y pagos digitales:</p>
+
+    <div class="payments">
+        <img src="https://via.placeholder.com/100x60?text=Banco">
+        <img src="https://via.placeholder.com/100x60?text=PayPhone">
+        <img src="https://via.placeholder.com/100x60?text=Transferencia">
+    </div>
+</section>
+
+<footer>
+    © 2026 GUGUCO – Todos los derechos reservados
+</footer>
+
+<script>
+function comprar(producto) {
+    const telefono = "593999999999"; // CAMBIA ESTE NÚMERO
+    const mensaje = `Hola, estoy interesado en: ${producto}`;
+    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
